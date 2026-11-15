@@ -40,7 +40,9 @@ The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv
 UNKNOWN (to be added after the manuscript is accepted or a DOI is issued).
 
 ## License
-UNKNOWN (to be decided by the authors before public release).
+The code and notebook are released under the MIT License (see `LICENSE`).
+
+The BLAT_ECOLX datasets (Firnberg 2014, Stiffler 2015) are **not** included in this repository. Their reuse terms are not covered by the MIT License here and are still to be confirmed.
 
 ## Known note
 The notebook writes its output to `results_final.json`, while the official file in this repository is `results_final_OFFICIAL.json`. The two are not guaranteed to be identical after a re-run; compare them before reporting numbers.
