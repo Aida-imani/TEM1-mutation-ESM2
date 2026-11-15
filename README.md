@@ -41,3 +41,6 @@ UNKNOWN (to be added after the manuscript is accepted or a DOI is issued).
 
 ## License
 UNKNOWN (to be decided by the authors before public release).
+
+## Known note
+The notebook writes its output to `results_final.json`, while the official file in this repository is `results_final_OFFICIAL.json`. The two are not guaranteed to be identical after a re-run; compare them before reporting numbers.
