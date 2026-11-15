@@ -1,0 +1,13 @@
+python 3.13.16
+torch 2.11.0+cu130
+fair-esm 2.0.0
+scikit-learn 1.6.1
+lightgbm 4.6.0
+optuna 5.0.0
+scipy 1.16.3
+numpy 2.1.3
+pandas 2.2.3
+device cuda
+gpu Tesla T4
+model esm2_t33_650M_UR50D
+wt_sequence_sha256 c9c4ef97b0e66cb20b51ba90e5889a0467f8155ef356c7a5a74914f06b91d468
