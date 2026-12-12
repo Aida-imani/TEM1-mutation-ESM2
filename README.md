@@ -46,7 +46,7 @@ Please cite this repository using `CITATION.cff` (GitHub: "Cite this repository"
 
 ## License
 - Code and notebook: MIT (see `LICENSE`).
-- ESM-2 embeddings (if released): CC BY 4.0, generated with ESM-2 (MIT).
+- ESM-2 embeddings (`data/`): CC BY 4.0, generated with ESM-2 (MIT).
 - The raw Firnberg 2014 and Stiffler 2015 data are **not** covered by this repository's license. They remain under their original terms.
 
 ## Known note
