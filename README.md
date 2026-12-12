@@ -25,7 +25,7 @@ The gain over the zero-shot baseline is not claimed to be statistically signific
 ## Data
 - The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv`) are **not** redistributed here. Download them from ProteinGym (BLAT_ECOLX) or MaveDB and cite the original papers.
 - The notebook writes and reads its derived files in the `data_v2/` folder (created by the notebook). Check the paths in the notebook before running.
-- ESM-2 embeddings are generated with `esm2_t33_650M_UR50D` (MIT). They can be regenerated with the notebook. If a copy is deposited (e.g. on Zenodo), it will be linked here.
+- ESM-2 embeddings (`esm2_t33_650M_UR50D`, MIT) are included in `data/` (`esm_embeddings_*.npy`) under CC BY 4.0. They can also be regenerated with the notebook.
 
 ## Reproducing
 - Local (CPU) and Google Colab (Tesla T4) environments are described in `versions.txt`.
