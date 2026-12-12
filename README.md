@@ -22,7 +22,12 @@ The inter-study agreement (Spearman between Firnberg and Stiffler on 4,782 share
 The gain over the zero-shot baseline is not claimed to be statistically significant: its confidence interval overlaps with the zero-shot interval.
 
 ## Data
-The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv`) and the ESM-2 embedding files are **not included** in this repository. The notebook expects them in `data_v2/`. Obtain the DMS data from ProteinGym (BLAT_ECOLX) and follow the notebook to regenerate the embeddings. Data-redistribution terms: UNKNOWN until confirmed by the authors.
+Precomputed mean-pooled ESM-2 embeddings (`esm2_t33_650M_UR50D`) are included in `data/`:
+- `data/esm_embeddings_firn.npy` (Firnberg 2014)
+- `data/esm_embeddings_sti.npy` (Stiffler 2015)
+- `data/esm_embeddings_combined.npy` (combined set)
+
+The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv`) are **not included**. Obtain them from ProteinGym (BLAT_ECOLX). The notebook expects the files in `data_v2/`; adjust the paths to `data/` for the embeddings, or regenerate them by following the notebook. Data-redistribution terms for the raw DMS data: UNKNOWN until confirmed by the authors.
 
 ## Reproducing
 - Local (CPU) and Google Colab (Tesla T4) environments are described in `versions.txt`.
