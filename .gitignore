@@ -8,3 +8,7 @@ data_v2/
 __pycache__/
 BLAT_ECOLX_*.csv
 README.bak.md
+
+!data/
+!data/*.npy
+!data/LICENSE-DATA.md
