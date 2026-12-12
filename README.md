@@ -1,4 +1,5 @@
 # TEM-1 β-lactamase (BLAT_ECOLX) deep mutational scanning: ESM-2 + PCA + LightGBM
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25136770.svg)](https://doi.org/10.5281/zenodo.25136770)
 
 Predicts single-mutant fitness effects from two deep mutational scans of TEM-1 β-lactamase (Firnberg et al. 2014; Stiffler et al. 2015), using zero-shot ESM-2 log-odds and mean-pooled ESM-2 embeddings, with PCA and LightGBM inside cross-validation folds.
 
@@ -40,7 +41,7 @@ The gain over the zero-shot baseline is not claimed to be statistically signific
 - Standard deviations use ddof = 0.
 
 ## Citation
-Please cite this repository using `CITATION.cff` (GitHub: "Cite this repository"). A DOI/manuscript reference will be added when available. Please also cite:
+Please cite this repository using `CITATION.cff` (GitHub: "Cite this repository"). DOI: [10.5281/zenodo.25136770](https://doi.org/10.5281/zenodo.25136770). Please also cite:
 - Firnberg et al. 2014, *A comprehensive, high-resolution map of a gene's fitness landscape*, Mol Biol Evol 31(6):1581.
 - Stiffler et al. 2015, *Evolvability as a function of purifying selection in TEM-1 β-lactamase*, Cell 160(5):882-892.
 
