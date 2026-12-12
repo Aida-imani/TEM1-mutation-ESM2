@@ -6,6 +6,7 @@ Predicts single-mutant fitness effects from two deep mutational scans of TEM-1 �
 - `mutation_project2.ipynb`: analysis notebook (cell outputs included).
 - `results_final_OFFICIAL.json`: final results used in the manuscript (do not edit).
 - `versions.txt`: package and hardware versions of the reference run.
+- `CITATION.cff`: citation metadata for this repository.
 
 ## Results (from `results_final_OFFICIAL.json`)
 | Setting | Own test set (Spearman, mean ± SD over 5 seeds) |
@@ -17,22 +18,19 @@ Predicts single-mutant fitness effects from two deep mutational scans of TEM-1 �
 
 Zero-shot ESM-2 Spearman: 0.7371 (Firnberg), 0.7315 (Stiffler).
 
-The inter-study agreement (Spearman between Firnberg and Stiffler on 4,782 shared substitutions) is 0.9373 (95% CI 0.9328–0.9412). In the JSON file this value is stored under the key `"ceiling"`; in the notebook it is named `inter_study_agreement`.
+The inter-study agreement (Spearman between Firnberg and Stiffler on 4,782 shared substitutions) is 0.9373 (95% CI 0.9328-0.9412). In the JSON file this value is stored under the key `"ceiling"`; in the notebook it is named `inter_study_agreement`.
 
 The gain over the zero-shot baseline is not claimed to be statistically significant: its confidence interval overlaps with the zero-shot interval.
 
 ## Data
-Precomputed mean-pooled ESM-2 embeddings (`esm2_t33_650M_UR50D`) are included in `data/`:
-- `data/esm_embeddings_firn.npy` (Firnberg 2014)
-- `data/esm_embeddings_sti.npy` (Stiffler 2015)
-- `data/esm_embeddings_combined.npy` (combined set)
-
-The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv`) are **not included**. Obtain them from ProteinGym (BLAT_ECOLX). The notebook expects the files in `data_v2/`; adjust the paths to `data/` for the embeddings, or regenerate them by following the notebook. Data-redistribution terms for the raw DMS data: UNKNOWN until confirmed by the authors.
+- The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv`) are **not** redistributed here. Download them from ProteinGym (BLAT_ECOLX) or MaveDB and cite the original papers.
+- The notebook writes and reads its derived files in the `data_v2/` folder (created by the notebook). Check the paths in the notebook before running.
+- ESM-2 embeddings are generated with `esm2_t33_650M_UR50D` (MIT). They can be regenerated with the notebook. If a copy is deposited (e.g. on Zenodo), it will be linked here.
 
 ## Reproducing
 - Local (CPU) and Google Colab (Tesla T4) environments are described in `versions.txt`.
-- Run the notebook top to bottom. Random seeds: 42 for LightGBM; split seeds 0–4.
-- Notebook was revised (labels and markdown numbers only). It has not been re-executed after the revision; re-run to confirm outputs match the JSON file.
+- Run the notebook top to bottom. Random seeds: 42 for LightGBM; split seeds 0-4.
+- The notebook was revised (labels and markdown numbers only). It has not been re-executed after the revision; re-run to confirm outputs match the JSON file.
 
 ## Method summary
 - Features: 1 zero-shot log-odds + 1,280 mean-pooled ESM-2 (`esm2_t33_650M_UR50D`, layer 33) embedding values, unscaled.
@@ -42,18 +40,14 @@ The raw DMS files (`BLAT_ECOLX_Firnberg_2014.csv`, `BLAT_ECOLX_Stiffler_2015.csv
 - Standard deviations use ddof = 0.
 
 ## Citation
-UNKNOWN (to be added after the manuscript is accepted or a DOI is issued).
+Please cite this repository using `CITATION.cff` (GitHub: "Cite this repository"). A DOI/manuscript reference will be added when available. Please also cite:
+- Firnberg et al. 2014, *A comprehensive, high-resolution map of a gene's fitness landscape*, Mol Biol Evol 31(6):1581.
+- Stiffler et al. 2015, *Evolvability as a function of purifying selection in TEM-1 β-lactamase*, Cell 160(5):882-892.
 
 ## License
-The code and notebook are released under the MIT License (see `LICENSE`).
-
-The BLAT_ECOLX datasets (Firnberg 2014, Stiffler 2015) are **not** included in this repository. Their reuse terms are not covered by the MIT License here and are still to be confirmed.
+- Code and notebook: MIT (see `LICENSE`).
+- ESM-2 embeddings (if released): CC BY 4.0, generated with ESM-2 (MIT).
+- The raw Firnberg 2014 and Stiffler 2015 data are **not** covered by this repository's license. They remain under their original terms.
 
 ## Known note
 The notebook writes its output to `results_final.json`, while the official file in this repository is `results_final_OFFICIAL.json`. The two are not guaranteed to be identical after a re-run; compare them before reporting numbers.
-
-## License
-
-- Code: MIT (see `LICENSE`).
-- Embeddings: CC BY 4.0, generated with ESM2 (MIT).
-- Raw fitness data (Firnberg 2014, Stiffler 2015, via ProteinGym/MaveDB) is NOT covered by this repository's license. It remains under its original terms. Please cite the original papers.

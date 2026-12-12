@@ -6,3 +6,5 @@ data_v2/
 .agent/
 .ipynb_checkpoints/
 __pycache__/
+BLAT_ECOLX_*.csv
+README.bak.md
