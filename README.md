@@ -51,3 +51,9 @@ The BLAT_ECOLX datasets (Firnberg 2014, Stiffler 2015) are **not** included in t
 
 ## Known note
 The notebook writes its output to `results_final.json`, while the official file in this repository is `results_final_OFFICIAL.json`. The two are not guaranteed to be identical after a re-run; compare them before reporting numbers.
+
+## License
+
+- Code: MIT (see `LICENSE`).
+- Embeddings: CC BY 4.0, generated with ESM2 (MIT).
+- Raw fitness data (Firnberg 2014, Stiffler 2015, via ProteinGym/MaveDB) is NOT covered by this repository's license. It remains under its original terms. Please cite the original papers.

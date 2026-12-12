@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "TITLE OF YOUR PROJECT"
+type: software
+authors:
+  - family-names: "Jafaripour Mashkaleh"
+    given-names: "Parastoo"
+  - family-names: "Tafazoli Moghim"
+    given-names: "Amir Hossein"
+  - family-names: "Imani"
+    given-names: "Aida"
+  - family-names: "Alijanianzadeh"
+    given-names: "Mahdi"
+license: MIT
+repository-code: "https://github.com/USERNAME/REPO"
+date-released: "2026-12-13"
